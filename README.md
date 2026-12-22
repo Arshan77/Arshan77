@@ -22,5 +22,5 @@ Tools: Git, GitHub, VS Code, Antigravity
 
 feel free to reach :
 Email: professional.arshan1@gmail.com
-LinkedIn: linkedin.com/in/arshan-rangrej
-GitHub: github.com/Arshan77
+ LinkedIn: linkedin.com/in/arshan-rangrej
+ GitHub: github.com/Arshan77
